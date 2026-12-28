@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8f5" />
+  <title>For Phatta — A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=IBM+Plex+Sans+Thai:wght@400;700&family=Prompt:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="font-preference.js"></script>
+</head>
+<body>
+  <div class="app-shell" data-locked="true">
+    <header class="site-header">
+      <a class="brand" href="#welcome" aria-label="For Phatta, กลับหน้าแรก">
+        <span class="brand-mark" aria-hidden="true">P<span>✦</span></span>
+        <span class="brand-name">For Phatta<small>THE BIRTHDAY EDITION</small></span>
+      </a>
+      <div class="header-note"><span class="tiny-heart">♥</span> Made with love</div>
+    </header>
+    <section id="login-gate" class="login-gate" aria-label="ยืนยันวันเกิดก่อนเข้าชม">
+      <div class="chapter login-chapter">
+        <div class="copy">
+          <div class="eyebrow">Private invitation</div>
+          <h1>For <em>Phatta.</em></h1>
+          <p>ก่อนเปิดของขวัญชิ้นนี้ ช่วยใส่วันเกิดของเธอเพื่อยืนยันว่าเป็นเจ้าของวันเกิดตัวจริงนะ 💗</p>
+          <form id="login-form" class="login-form" novalidate>
+            <label class="login-label" for="passcode-input">รหัสผ่าน (วันเกิด ค.ศ. รูปแบบ DD/MM/YYYY)</label>
+            <div class="passcode-field">
+              <input
+                id="passcode-input"
+                type="password"
+                inputmode="numeric"
+                autocomplete="off"
+                maxlength="10"
+                placeholder="DD/MM/YYYY"
+                aria-describedby="login-error login-hint"
+                required
+              />
+              <button type="button" id="toggle-passcode" class="toggle-passcode" aria-label="แสดงรหัสผ่าน" aria-pressed="false">แสดง</button>
+            </div>
+            <p id="login-error" class="login-error" role="alert" hidden></p>
+            <div class="actions">
+              <button type="submit" class="primary">ปลดล็อกของขวัญ<span class="arrow" aria-hidden="true">→</span></button>
+            </div>
+            <div id="login-hint" class="hint"><span aria-hidden="true">✦</span> ใช้วัน/เดือน/ปี ค.ศ. เช่น 01/01/2000</div>
+          </form>
+        </div>
+        <div class="art">
+          <div class="orbit"></div>
+          <span class="spark s1" aria-hidden="true">✦</span>
+          <span class="spark s2" aria-hidden="true">✧</span>
+          <span class="spark s3" aria-hidden="true">✦</span>
+          <span class="petal p1" aria-hidden="true"></span>
+          <span class="petal p2" aria-hidden="true"></span>
+          <div class="paper-card login-card">
+            <div class="card-icon" aria-hidden="true">♡</div>
+            <div class="card-title">Just for you</div>
+            <div class="card-rule"></div>
+            <div class="card-small">ENTER YOUR BIRTHDAY</div>
+          </div>
+          <span class="art-index" aria-hidden="true">PRIVATE · 00</span>
+          <span class="art-caption" aria-hidden="true">A little secret</span>
+        </div>
+      </div>
+      <div id="unlock-overlay" class="unlock-overlay" hidden role="status" aria-live="polite">
+        <div class="unlock-card">
+          <div class="check-badge" aria-hidden="true">
+            <svg viewBox="0 0 52 52">
+              <path class="check-mark" d="M15 27 L22.5 34.5 L37.5 18.5" />
+            </svg>
+          </div>
+          <div class="card-small">VERIFIED</div>
+          <div class="unlock-title">Welcome, <em>Phatta.</em></div>
+          <p class="unlock-sub">กำลังเปิดของขวัญให้เธอ 💗</p>
+        </div>
+      </div>
+    </section>
+    <main id="main" tabindex="-1"></main>
+    <footer class="story-footer">
+      <div class="footer-heading"><span class="footer-label">THE STORY</span><span id="chapter-count">01 / 07</span></div>
+      <nav id="chapter-nav" aria-label="เลือกบทของเรื่องราว"></nav>
+    </footer>
+  </div>
+  <script src="personalize.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

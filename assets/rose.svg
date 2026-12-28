@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="105 80 280 390" fill="none">
+  <defs>
+    <linearGradient id="stem" x1="228" y1="280" x2="273" y2="493" gradientUnits="userSpaceOnUse"><stop stop-color="#84916b"/><stop offset=".5" stop-color="#60734c"/><stop offset="1" stop-color="#a6a875"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a2ad7c"/><stop offset=".5" stop-color="#687e51"/><stop offset="1" stop-color="#4c633e"/></linearGradient>
+    <linearGradient id="outer" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffcfdb"/><stop offset=".42" stop-color="#ed94b0"/><stop offset="1" stop-color="#b64871"/></linearGradient>
+    <linearGradient id="light" x1=".1" y1="0" x2=".65" y2="1"><stop stop-color="#ffe0e5"/><stop offset=".45" stop-color="#f6aac1"/><stop offset="1" stop-color="#d15e88"/></linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffd0dc"/><stop offset=".48" stop-color="#ee8fae"/><stop offset="1" stop-color="#b83e70"/></linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f8a9c2"/><stop offset=".55" stop-color="#dd668e"/><stop offset="1" stop-color="#9f315f"/></linearGradient>
+    <radialGradient id="heart"><stop stop-color="#91345b"/><stop offset=".52" stop-color="#c85480"/><stop offset="1" stop-color="#f7a8c0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="258" cy="451" rx="50" ry="4" fill="#a85870" opacity=".12" filter="url(#shadow)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 50) scale(1 .8)">
+    <path d="M249 249 C239 305 266 348 253 409 C249 437 252 470 265 496" stroke="#526642" stroke-width="7"/>
+    <path d="M249 249 C239 305 266 348 253 409 C249 437 252 470 265 496" stroke="url(#stem)" stroke-width="4"/>
+    <path d="M254 393 Q213 354 163 347 M257 365 Q301 318 342 310 M252 434 Q222 410 195 408" stroke="#65754f" stroke-width="3"/>
+    <g fill="url(#leaf)" stroke="#62734d" stroke-width="1.2">
+      <path d="M217 367 Q181 371 145 337 L154 338 145 328 158 330 152 320 Q202 322 217 367Z"/>
+      <path d="M193 353 Q159 353 134 339 L143 337 133 329 144 330 136 321 Q174 325 193 353Z"/>
+      <path d="M274 350 Q291 310 337 300 L332 308 344 304 338 314 350 311 Q328 347 274 350Z"/>
+      <path d="M302 328 Q329 294 367 295 L359 301 372 300 364 308 376 306 Q344 334 302 328Z"/>
+      <path d="M235 420 Q211 425 185 397 L194 399 187 390 Q221 390 235 420Z"/>
+    </g>
+    <g stroke="#bdc394" stroke-width="1.1" opacity=".8">
+      <path d="M215 365 Q187 344 154 329 M190 351 L148 329 M278 348 Q309 323 339 308 M305 327 L365 303 M232 417 L195 398"/>
+      <path d="M190 348 L183 332 M179 343 L169 342 M304 329 L313 311 M322 319 L338 320 M215 407 L213 397"/>
+    </g>
+    <g fill="#74835c" stroke="#63744e" stroke-width="1.2">
+      <path d="M240 254 Q220 275 205 283 Q222 258 225 245Z"/>
+      <path d="M250 252 Q258 276 277 283 Q265 261 269 244Z"/>
+      <path d="M238 260 Q247 280 252 288 Q260 273 259 255Z"/>
+    </g>
+    </g>
+    <!-- Outer petals -->
+    <g stroke="#b85179" stroke-width="1.5">
+      <path fill="url(#outer)" d="M244 248 C208 251 162 232 147 199 C140 184 135 164 140 151 Q154 159 173 153 C200 156 226 194 244 248Z"/>
+      <path fill="url(#light)" d="M247 245 C285 257 330 224 347 196 Q361 171 356 153 Q343 159 327 153 C291 154 262 196 247 245Z"/>
+      <path fill="url(#mid)" d="M191 193 Q156 156 168 120 Q181 126 196 115 Q225 105 244 146 L247 220Z"/>
+      <path fill="url(#light)" d="M247 210 Q263 151 291 120 Q311 113 326 121 Q337 122 341 116 Q350 153 320 189Z"/>
+      <path fill="url(#outer)" d="M208 166 Q188 135 202 109 Q218 113 232 101 Q247 92 262 104 Q280 102 294 111 Q307 127 283 161 L242 193Z"/>
+      <path fill="url(#light)" d="M179 207 Q168 181 156 178 Q165 208 187 229 Q211 251 249 257 Q224 220 179 207Z"/>
+      <path fill="url(#outer)" d="M245 255 Q277 252 304 235 Q334 214 340 187 Q322 199 302 202 Q264 212 245 255Z"/>
+    </g>
+    <!-- Middle petals -->
+    <g stroke="#bf557d" stroke-width="1.4">
+      <path fill="url(#mid)" d="M242 225 Q207 216 184 184 Q169 163 178 140 Q195 148 208 144 Q233 151 250 187Z"/>
+      <path fill="url(#light)" d="M242 223 Q280 220 308 189 Q329 168 324 141 Q308 149 296 144 Q270 150 247 186Z"/>
+      <path fill="url(#mid)" d="M209 171 Q195 149 211 124 Q223 129 238 116 Q250 110 266 120 Q280 123 289 119 Q303 142 277 169 L244 193Z"/>
+      <path fill="url(#light)" d="M196 183 Q209 196 225 198 Q249 205 264 231 Q230 230 208 214 Q189 202 185 178Z"/>
+      <path fill="url(#outer)" d="M235 229 Q254 199 279 192 Q299 186 313 175 Q309 204 284 220 Q263 233 235 229Z"/>
+    </g>
+    <!-- Inner petals -->
+    <g stroke="#b64c76" stroke-width="1.25">
+      <path fill="url(#deep)" d="M242 199 Q214 190 207 167 Q203 150 214 140 Q229 145 239 134 Q253 129 270 140 Q283 139 288 147 Q289 168 267 185Z"/>
+      <path fill="url(#light)" d="M239 201 Q216 191 211 171 Q208 161 211 151 Q223 165 241 167 Q258 173 268 190Z"/>
+      <path fill="url(#mid)" d="M240 198 Q253 176 274 169 Q284 165 289 153 Q289 175 272 188 Q258 199 240 198Z"/>
+      <path fill="url(#heart)" d="M220 158 Q220 145 237 141 Q252 136 266 146 Q278 153 268 165 Q258 177 242 177 Q224 173 220 158Z"/>
+      <path fill="url(#mid)" d="M224 153 Q228 144 240 144 Q254 143 263 151 Q247 147 236 155 Q230 161 240 170 Q226 166 224 153Z"/>
+      <path fill="url(#deep)" d="M239 157 Q247 148 258 154 Q264 158 256 164 Q250 170 240 166 Q234 162 239 157Z"/>
+      <path fill="url(#light)" d="M239 159 Q244 153 253 155 Q246 156 244 161 Q244 164 249 165 Q240 165 239 159Z"/>
+    </g>
+    <!-- Delicate petal highlights -->
+    <g stroke="#ffe1e8" stroke-width="1.6" opacity=".8">
+      <path d="M144 158 Q151 166 169 163 M171 123 Q183 132 199 119 M205 111 Q219 118 235 104 M265 108 Q278 108 290 114 M329 124 Q337 128 342 123 M328 157 Q343 165 353 158"/>
+      <path d="M181 146 Q193 155 207 149 M214 127 Q224 133 239 120 M294 149 Q309 155 320 147 M192 184 Q206 203 226 207 M273 204 Q295 196 305 185 M163 186 Q176 213 195 224 M309 213 Q329 203 337 194"/>
+      <path d="M215 155 Q227 155 238 143 M221 173 Q230 185 245 188 M249 185 Q265 174 275 172"/>
+    </g>
+    <g stroke="#9f3e69" stroke-width=".9" opacity=".35">
+      <path d="M153 176 Q171 218 211 236 M160 179 Q180 215 218 235 M334 170 Q324 204 292 228 M340 174 Q331 201 310 216 M184 156 Q188 181 213 202 M317 157 Q308 184 287 196 M211 134 Q207 148 220 161"/>
+    </g>
+  </g>
+</svg>
