@@ -4,7 +4,8 @@ const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'dist');
 const files = [
   'index.html', 'styles.css', 'app.js', 'personalize.js',
-  'font-preference.js', 'fonts.html', 'fonts.css', 'fonts.js'
+  'font-preference.js', 'fonts.html', 'fonts.css', 'fonts.js',
+  'manifest.webmanifest', 'install.js'
 ];
 fs.mkdirSync(output, { recursive: true });
 for (const file of files) {

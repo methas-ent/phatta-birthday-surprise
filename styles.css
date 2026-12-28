@@ -130,6 +130,14 @@ audio { width: 100%; }
 @keyframes drawCheck { to { stroke-dashoffset: 0; } }
 @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-4px); } }
 [hidden] { display: none !important; }
+.header-tools { display: flex; align-items: center; gap: 14px; }
+.install-button { border: 1px solid #d9adbc; background: #fff5f4; color: var(--ink); padding: 8px 12px; border-radius: 30px; font-size: 12px; min-height: 36px; }
+.install-guide { border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 22px; width: min(420px, calc(100% - 32px)); padding: 25px; }
+.install-guide::backdrop { background: #51283b66; }
+.install-guide h2 { font-family: var(--sans); font-size: 26px; letter-spacing: -.03em; margin: 12px 0; }
+.install-guide p, .install-guide li { font-size: 15px; line-height: 1.7; color: var(--muted); }
+.install-guide ol { padding-left: 22px; }
+.install-guide form { margin-top: 18px; }
 @keyframes arrive { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes sway { 0%,100% { transform: rotate(-1deg); } 50% { transform: rotate(1deg); } }
 @keyframes twinkle { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
@@ -146,6 +154,8 @@ audio { width: 100%; }
   .brand-name { font-size: 20px; }
   .brand-name small { font-size: 7px; }
   .header-note { font-size: 10px; }
+  .header-tools .header-note { display: none; }
+  .install-button { font-size: 11px; }
   main, .login-gate { padding: 20px 0 24px; align-items: flex-start; }
   .chapter { display: flex; flex-direction: column-reverse; gap: 20px; }
   .art { width: 100%; height: clamp(265px, 73vw, 400px); min-height: 0; border-radius: 140px 140px 19px 19px; }
