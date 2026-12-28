@@ -6,6 +6,8 @@ A mobile-first, seven-chapter birthday surprise. The prototype uses original SVG
 
 Run `npm run dev` and open http://localhost:5173. You can also open `index.html` directly.
 
+For Vercel, the included `vercel.json` runs `npm run build` and publishes `dist/` as a static site. To preview the build locally, run `npm run build` and inspect the generated files in `dist/`.
+
 Compare the Thai typefaces at http://localhost:5173/fonts.html. The default is Anuphan. Selecting a font on that page applies it to the birthday app in the current browser. The Google Fonts stylesheet requires an internet connection.
 
 ## Personalize
